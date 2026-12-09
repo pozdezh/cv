@@ -1,0 +1,150 @@
+\documentclass[10pt,a4paper]{article}
+
+% Packages
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=0.58in]{geometry}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{titlesec}
+\usepackage{xcolor}
+
+% Colors
+\definecolor{accent}{RGB}{20, 36, 74}
+\definecolor{textgray}{RGB}{65, 65, 65}
+
+% Hyperref Setup
+\hypersetup{
+    colorlinks=true,
+    urlcolor=accent,
+    linkcolor=accent,
+    pdfauthor={Constantin Shoot Vayevoda},
+    pdftitle={Constantin Shoot Vayevoda - Resume}
+}
+
+% Page Style
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\tabcolsep}{0pt}
+
+% Section Formatting
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{2pt}\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+
+% Custom Commands
+\newcommand{\resumeItem}[1]{\item \small{#1}}
+\newcommand{\resumeSubheading}[4]{
+  \item
+  \textbf{#1}\enspace\textbar\enspace{\small #2}\\
+  \textit{#3}\enspace\textbar\enspace\textit{#4}
+}
+\newcommand{\resumeProjectHeading}[3]{
+  \item
+  \textbf{#1}\enspace\textbar\enspace #2\\
+  \textit{#3}
+}
+\newcommand{\resumeRoleHeading}[4]{
+  \item
+  \textbf{#3}\enspace\textbar\enspace{\small #4}\\
+  {\small #1\enspace\textbar\enspace #2}
+}
+
+\begin{document}
+
+% Header
+\begin{center}
+    {\fontsize{19}{21}\selectfont \textbf{Constantin Shoot Vayevoda}} \\
+    \vspace{3pt}
+    {\small Catalonia, Spain \enspace $|$ \enspace Open to relocation \enspace $|$ \enspace \href{mailto:shoot.constantin@gmail.com}{shoot.constantin@gmail.com} \enspace $|$ \enspace \href{https://linkedin.com/in/constantin-shoot/}{linkedin.com/in/constantin-shoot/}} \\
+    {\small CV \& portfolio: \href{https://github.com/pozdezh/cv}{github.com/pozdezh/cv}}
+\end{center}
+
+% Profile
+\section{Professional Summary}
+\small{Telecommunications and biomedical engineering graduate with hands-on experience in embedded firmware, electronics, wireless communications and Linux-based IoT systems, combining software development with hardware assembly and testing.}
+
+% Education
+\section{Education}
+\begin{itemize}[leftmargin=0pt, label={}, itemsep=2pt, topsep=2pt]
+    \resumeSubheading
+      {\href{https://www.urv.cat/}{Universitat Rovira i Virgili (URV)}}{Tarragona, Spain}
+      {Double Bachelor's in Biomedical Engineering and Telecommunication Systems and Services Engineering}{Sep 2021 -- Sep 2026}
+\end{itemize}
+
+% Experience
+\section{Work Experience}
+\begin{itemize}[leftmargin=0pt, label={}, itemsep=3pt, topsep=1pt]
+
+    \resumeRoleHeading
+      {Smart Technologies Research Group, Universitat Rovira i Virgili}{Tarragona, Spain}
+      {Research Collaborator (voluntary)}{Mar 2025 -- Feb 2026; Jul 2026 -- Present}
+      \begin{itemize}[leftmargin=14pt, itemsep=0pt, topsep=1pt]
+        \resumeItem{Contributed to the ECEAAS-COG IoT sensing system across embedded devices, wireless communications, server infrastructure, and field-trial hardware preparation within the Department of Computer Engineering and Mathematics.}
+        \resumeItem{Currently supports research scoping for a potential scientific paper.}
+      \end{itemize}
+
+    \resumeRoleHeading
+      {Quality Chemicals}{Esparreguera, Spain}
+      {Maintenance Worker}{Sep 2026 -- Oct 2026}
+      \begin{itemize}[leftmargin=14pt, itemsep=0pt, topsep=1pt]
+        \resumeItem{Performed plant construction, maintenance, installation, and dismantling work; designed and installed signage and used MIG and arc welding.}
+      \end{itemize}
+
+    \resumeRoleHeading
+      {Smart Technologies Research Group, Universitat Rovira i Virgili}{Tarragona, Spain}
+      {Research Support Technician (contract)}{Mar 2026 -- Jun 2026}
+      \begin{itemize}[leftmargin=14pt, itemsep=0pt, topsep=1pt]
+        \resumeItem{Selected through a competitive technical examination and interview to support the distributed sensing fleet.}
+      \end{itemize}
+\end{itemize}
+
+% Projects
+\section{Selected Projects}
+\begin{itemize}[leftmargin=0pt, label={}, itemsep=3pt, topsep=1pt]
+    \resumeProjectHeading
+      {\href{https://github.com/pozdezh/Project_OMEGA_Ph2}{Secure Distributed IoT Sensing Fleet}}{2026}
+      {Final Degree Project II, URV; 100\% (Honours)}
+      \begin{itemize}[leftmargin=14pt, itemsep=0pt, topsep=1pt]
+        \resumeItem{Integrated ESP32-S3 noise units, Raspberry Pi air-quality units, and a Linux server into a fleet secured with mutual certificate-based DTLS 1.3 and device revocation, with autonomous recovery, telemetry, and dashboard-based fleet management.}
+        \resumeItem{Prepared, assembled, and adapted 44 sensing units (22 noise and 22 air-quality) for field trials.}
+      \end{itemize}
+
+    \resumeProjectHeading
+      {Build Your Own Satellite in 5 Days Summer School}{Jun 2026}
+      {Académie Spatiale d'Île-de-France; Université Paris-Est Créteil (UPEC), France}
+      \begin{itemize}[leftmargin=14pt, itemsep=0pt, topsep=1pt]
+        \resumeItem{One of four URV students awarded an I-Networks international mobility grant to attend.}
+        \resumeItem{Selected as Mechanical Engineering and Deployment Team Lead; collaborated on and field-tested a remote solar-panel deployment solution.}
+      \end{itemize}
+
+    \resumeProjectHeading
+      {\href{https://github.com/pozdezh/Project_DELTA_Ph1}{Contextual Sensing: Air Quality and Noise}}{2025}
+      {Final Degree Project I; 100\% \enspace \href{https://doi.org/10.1007/978-3-032-17174-0_7}{co-authored Springer paper}}
+      \begin{itemize}[leftmargin=14pt, itemsep=0pt, topsep=1pt]
+        \resumeItem{Built modular sensing kits with ESP32 RTOS/ESP-IDF firmware and Raspberry Pi data-collection software; performed acoustic signal processing and statistical correlation analysis.}
+      \end{itemize}
+\end{itemize}
+
+% Skills
+\section{Technical Skills}
+\small
+\textbf{Embedded and Electronics}\enspace\textbar\enspace C/C++, Python, ESP32-S3, ESP-IDF, RTOS, Raspberry Pi, electronics integration, soldering, microcontroller debugging, CAD, 3D printing, ADS, oscilloscopes \\
+\textbf{Telecommunications and Systems}\enspace\textbar\enspace WLAN, IoT, telemetry, communication protocols, DSP, RF/antenna fundamentals, secure device communications \\
+\textbf{Biomedical}\enspace\textbar\enspace biomedical instrumentation, physiology, medical robotics, digital health \\
+\textbf{Additional}\enspace\textbar\enspace MATLAB, R, Java, VHDL; teamwork, technical communication, adaptability \\
+\textbf{Languages}\enspace\textbar\enspace English (EF SET C2, 72/100); Spanish and Catalan (professional); Belarusian and Russian (native)
+\normalsize
+
+% Credentials and Additional Experience
+\section{Credentials, Memberships and Additional Experience}
+\small
+\textbf{Professional Registration}\enspace\textbar\enspace COITT (Spain), registered member no.\ 19680; AEGITT member \\
+\textbf{Credentials}\enspace\textbar\enspace IBM SkillsBuild: Project Management Fundamentals, Cybersecurity Fundamentals; MathWorks: Wireless Communications Onramp, Signal Generation and Resampling; URV: Proactivity; Flexibility and Adaptability (2026) \\
+\textbf{Technical Engagement}\enspace\textbar\enspace URV Entrepreneurship Hackathon: developed a Telegram queue-booking prototype; URSI-Spain event support (2025); URBots \\
+\textbf{Earlier Experience}\enspace\textbar\enspace Hospitality (2019--2023): waiter, kitchen assistant and ice-cream server; customer service, cash handling and menu translation. Factory assistant (Jul--Sep 2016): production support, hygiene, product handling and deliveries.
+\normalsize
+
+\end{document}
