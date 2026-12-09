@@ -1,0 +1,87 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: #10151c;
+  color: #d7dfe9;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, h5, h6, strong, dt {
+  color: #f0f4fa;
+}
+
+a, header h1 a {
+  color: #8bc4ff;
+}
+
+a:hover, a:focus-visible, header h1 a:hover {
+  color: #b9ddff;
+  font-weight: inherit;
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid #8bc4ff;
+  outline-offset: 4px;
+  border-radius: 2px;
+}
+
+a small, small, footer {
+  color: #aab8ca;
+}
+
+header, section {
+  border-color: #354357;
+}
+
+h2 {
+  border-top: 1px solid #354357;
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+}
+
+code, pre {
+  background: #1a2330;
+  color: #e4ecf7;
+  border-color: #354357;
+}
+
+pre code {
+  font-size: 14px;
+}
+
+blockquote {
+  border-color: #354357;
+  color: #aab8ca;
+}
+
+th, td {
+  border-color: #354357;
+}
+
+th, hr {
+  background: #1a2330;
+  color: #f0f4fa;
+}
+
+::selection {
+  background: #284f78;
+  color: #ffffff;
+}
+
+@media print {
+  :root { color-scheme: light; }
+  body { background: #ffffff; color: #20252b; }
+  h1, h2, h3, h4, h5, h6, strong, dt { color: #10151c; }
+  a, header h1 a { color: #174e80; }
+  a small, small, footer { color: #485566; }
+  pre, code, th { background: #f2f4f7; color: #20252b; }
+}
