@@ -28,10 +28,10 @@ Co-author of [Self-Organising and Autonomous IoT-based Monitoring Units for Smar
 
 ## Recommendations
 
-- **Prof. David Girbau Sala**, full professor and telecommunications / double-degree coordinator, Universitat Rovira i Virgili: [read the recommendation (PDF)](recommendations/David_Girbau_Recommendation_public.pdf).
-- **Dr. Antoni Martínez Ballesté**, associate professor and supervisor of both final-degree projects, Universitat Rovira i Virgili: [read the recommendation (PDF)](recommendations/Antoni_Martinez_Balleste_Recommendation_public.pdf).
+- **Prof. David Girbau Sala**, full professor and telecommunications / double-degree coordinator, Universitat Rovira i Virgili: [read the signed recommendation (PDF)](recommendations/David_Girbau_Recommendation_signed.pdf).
+- **Dr. Antoni Martínez Ballesté**, associate professor and supervisor of both final-degree projects, Universitat Rovira i Virgili: [read the signed recommendation (PDF)](recommendations/Antoni_Martinez_Balleste_Recommendation_signed.pdf).
 
-These are public copies with national identifiers and digital-signature certificate data removed. They do not carry verifiable digital signatures; the original signed letters are available on request.
+The original digitally signed PDFs are provided unchanged.
 
 ## Contact
 
