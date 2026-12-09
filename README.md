@@ -37,9 +37,10 @@ Co-author of [Self-Organising and Autonomous IoT-based Monitoring Units for Smar
 The editable source is [source/main.tex](source/main.tex). From the repository root, build with a LaTeX installation containing `latexmk` and `pdflatex`:
 
 ```text
-latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build source/main.tex
+cd source
+latexmk -pdf -interaction=nonstopmode -halt-on-error -outdir=build main.tex
 ```
 
-Check that `build/main.pdf` is one page, review its layout and links, then replace `Constantin_Shoot_Vayevoda_CV.pdf` with that file. Keep the published filename unchanged so existing links continue to work.
+Check that `source/build/main.pdf` is one page, review its layout and links, then replace the repository-root `Constantin_Shoot_Vayevoda_CV.pdf` with that file. Keep the published filename unchanged so existing links continue to work.
 
 The current PDF is also available directly at [pozdezh.github.io/cv/Constantin_Shoot_Vayevoda_CV.pdf](https://pozdezh.github.io/cv/Constantin_Shoot_Vayevoda_CV.pdf).
