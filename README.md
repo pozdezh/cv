@@ -26,6 +26,13 @@ Modular air-quality and noise sensing kits using ESP32 RTOS/ESP-IDF firmware and
 
 Co-author of [Self-Organising and Autonomous IoT-based Monitoring Units for Smart Environments (Springer)](https://doi.org/10.1007/978-3-032-17174-0_7).
 
+## Recommendations
+
+- **Prof. David Girbau Sala**, full professor and telecommunications / double-degree coordinator, Universitat Rovira i Virgili: [read the recommendation (PDF)](recommendations/David_Girbau_Recommendation_public.pdf).
+- **Dr. Antoni Martínez Ballesté**, associate professor and supervisor of both final-degree projects, Universitat Rovira i Virgili: [read the recommendation (PDF)](recommendations/Antoni_Martinez_Balleste_Recommendation_public.pdf).
+
+These are public copies with national identifiers and digital-signature certificate data removed. They do not carry verifiable digital signatures; the original signed letters are available on request.
+
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/constantin-shoot/)
