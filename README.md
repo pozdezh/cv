@@ -26,6 +26,11 @@ Modular air-quality and noise sensing kits using ESP32 RTOS/ESP-IDF firmware and
 
 Co-author of [Self-Organising and Autonomous IoT-based Monitoring Units for Smart Environments (Springer)](https://doi.org/10.1007/978-3-032-17174-0_7).
 
+## Grants and mentoring
+
+- **ApadrinaTIC study grant and industry mentoring (2025–2026)** — Awarded a study grant and a place in the industry mentoring programme run by Cercle Tecnològic for ICT students at Catalan universities. [Programme details](https://tramits.gencat.cat/ca/tramits/tramits-temes/ApadrinaTic).
+- **URV I-Networks international mobility grant (June 2026)** — One of four URV students awarded funding to attend the *Build Your Own Satellite in 5 Days* summer school, organised by the Académie Spatiale d'Île-de-France and Université Paris-Est Créteil (UPEC), France. Selected as Mechanical Engineering and Deployment Team Lead; collaborated on and field-tested a remote solar-panel deployment solution. [Summer school](https://academiespatiale.fr/index.php/2026/03/26/ouverture-des-inscriptions-ecole-dete-build-your-own-satellite-in-5-days-juin-2026/).
+
 ## Recommendations
 
 - **Prof. David Girbau Sala**, full professor and telecommunications / double-degree coordinator, Universitat Rovira i Virgili: [read the signed recommendation (PDF)](recommendations/David_Girbau_Recommendation_signed.pdf).
